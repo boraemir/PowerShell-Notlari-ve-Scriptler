@@ -1,0 +1,9 @@
+# Scriptlerin ürettiği rapor çıktıları
+*.csv
+*.log
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
